@@ -1178,7 +1178,7 @@
             "open_issues": 1,
             "owner": "makarandtapaswi",
             "repo": "MovieQA_CVPR2016",
-            "stars": 78,
+            "stars": 79,
             "topics": []
           },
           "first_seen": "2026-08-29T01:46:31.117Z"
@@ -1514,7 +1514,7 @@
             "open_issues": 79,
             "owner": "PaddlePaddle",
             "repo": "ERNIE",
-            "stars": 7742,
+            "stars": 7744,
             "topics": [
               "ernie",
               "ernie-45",
@@ -2352,7 +2352,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T00:23:12.440Z",
+    "last_updated": "2026-12-01T08:33:55.176Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome vision and language resources (still under construction... stay tuned!)",
@@ -2364,7 +2364,7 @@
       "open_issues": 1,
       "owner": "sangminwoo",
       "repo": "awesome-vision-and-language",
-      "stars": 569,
+      "stars": 570,
       "topics": [
         "awesome",
         "awesome-list",
